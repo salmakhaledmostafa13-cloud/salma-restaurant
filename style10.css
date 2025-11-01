@@ -1,0 +1,488 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.sec1 {
+    background-image: url(resturante/home_bg.jpeg);
+    background-size: cover;
+    width: 100%;
+    height: 100vh;
+}
+
+nav {
+
+    width: 100%;
+    height: 7vh;
+    position: relative;
+}
+
+nav img {
+    width: 7%;
+    position: absolute;
+    left: 20px;
+}
+
+nav ul {
+    position: absolute;
+
+    top: 16px;
+    left: 57%;
+    width: fit-content;
+    height: 7vh;
+    display: flex;
+    list-style-type: none;
+    gap: 50px;
+
+
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+.content {
+
+    width: fit-content;
+    text-align: center;
+    margin-left: 30%;
+    margin-top: 28vh;
+    color: white;
+    font-size: large;
+}
+
+.content span {
+    color: yellow;
+}
+
+.content button {
+    padding: 20px;
+    border-radius: 20px;
+    border-color: white;
+}
+
+main {
+    background-color: whitesmoke;
+    width: 100%;
+    height: 100vh;
+}
+
+.sec2 {
+    position: relative;
+}
+
+.about {
+    position: absolute;
+    top: 7vh;
+    text-align: center;
+    margin-left: 34%;
+}
+
+.about p {
+    color: gray;
+}
+
+.botton {
+    width: 30%;
+    top: 30vh;
+    position: relative;
+    font-size: large;
+    color: gray;
+}
+
+.img {
+    width: 45%;
+    justify-content: left;
+    align-content: center;
+    flex-direction: row;
+    position: relative;
+    left: 55%;
+    bottom: 20vh;
+    padding: 20px;
+}
+
+button {
+    position: relative;
+    top: 30vh;
+    padding: 10px;
+    background-color: black;
+    color: white;
+}
+
+/* the end of section2 */
+
+#background {
+    background-image: url("resturante/offer-background.jpg");
+    width: 100%;
+    height: 100vh;
+    color: white;
+
+}
+
+.offers {
+    text-align: center;
+    padding: 30px;
+}
+
+.offers h2 {
+
+    color: goldenrod;
+}
+
+.pasta {
+    background-image: url("resturante/offer1.png");
+    left: 10%;
+    background-repeat: no-repeat;
+    width: 70%;
+    height: 45vh;
+    position: relative;
+
+}
+
+.pasta {
+    background-image: urlurl("resturante/offer2.png");
+    left: 10%;
+    background-repeat: no-repeat;
+    width: 70%;
+    height: 45vh;
+    position: relative;
+
+}
+
+.pasta {
+    background-image: url("resturante/offer3.png");
+    left: 10%;
+    background-repeat: no-repeat;
+    width: 70%;
+    height: 45vh;
+    position: relative;
+
+}
+
+.conpasta {
+
+    position: relative;
+    top: 45vh;
+    width: 40%;
+    height: 15vh;
+    right: 7%;
+    text-align: center;
+
+}
+
+.menu1 {
+
+    display: flex;
+    justify-content: space-between;
+}
+
+/* the end of the section */
+
+.sec4 {
+    /* background-color:blueviolet ; */
+    width: 100%;
+    height: 100vh;
+}
+
+.add {
+    text-align: center;
+}
+
+.menu {
+    /* border: 2px solid red; */
+    width: 95%;
+    height: 00vh;
+    position: relative;
+    top: 30px;
+    left: 4%;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 100px 100px 100px 100px;
+    gap: 10px;
+    /* background-color: blue; */
+}
+
+.boxs1 {
+    /* background-color: aqua; */
+    display: flex;
+
+}
+
+.boxs1 span {
+    color: goldenrod;
+
+}
+
+.boxs2 {
+    /* background-color: blue; */
+    display: flex;
+}
+
+.boxs2 span {
+    color: goldenrod;
+
+}
+
+.boxs2 img {
+    border-radius: 50%;
+}
+
+.boxs3 {
+    /* background-color:red ; */
+    display: flex;
+}
+
+.boxs3 span {
+    color: goldenrod;
+
+}
+
+.boxs4 {
+    /* background-color: black; */
+    display: flex;
+}
+
+.boxs4 img {
+    border-radius: 50%;
+}
+
+.boxs4 span {
+    color: goldenrod;
+
+}
+
+.boxs5 {
+    /* background-color: blanchedalmond; */
+    display: flex;
+}
+
+.boxs5 span {
+    color: goldenrod;
+
+}
+
+.boxs6 {
+    /* background-color: palegreen; */
+    display: flex;
+}
+
+.boxs6 span {
+    color: goldenrod;
+
+}
+
+.boxs6 img {
+    border-radius: 50%;
+}
+
+.boxs7 {
+    /* background-color: paleturquoise; */
+    display: flex;
+}
+
+.boxs7 span {
+    color: goldenrod;
+
+}
+
+.boxs8 {
+    /* background-color: palevioletred; */
+    display: flex;
+}
+
+.boxs8 span {
+    color: goldenrod;
+
+}
+
+.boxs8 img {
+    border-radius: 50%;
+}
+
+.boxs9 {
+    /* background-color: pink; */
+    display: flex;
+}
+
+.boxs9 span {
+    color: goldenrod;
+
+}
+
+.boxs10 {
+    /* background-color: purple; */
+    display: flex;
+}
+
+.boxs10 span {
+    color: goldenrod;
+
+}
+
+.boxs10 img {
+    border-radius: 50%;
+}
+
+.boxs11 {
+    /* background-color: powderblue; */
+    display: flex;
+}
+
+.boxs11 span {
+    color: goldenrod;
+
+}
+
+.boxs12 {
+    /* background-color: orange; */
+    display: flex;
+}
+
+.boxs12 span {
+    color: goldenrod;
+
+}
+
+.boxs12 img {
+    border-radius: 50%;
+}
+
+/* the end of the section */
+.sec5 {
+    background-image: url("resturante/daytime_bg.jpeg");
+    width: 100%;
+    height: 40vh;
+}
+
+#images {
+    width: 50%;
+    height: 30vh;
+    position: relative;
+    top: 27vh;
+    display: flex;
+    justify-content: space-evenly;
+
+}
+
+.img {
+    /* justify-content:center; */
+    gap: 20%;
+
+}
+
+/* the end of the section */
+.sec6 {
+    background-image: url("resturante/offer-background.jpg");
+    width: 100%;
+    height: 100vh;
+}
+
+.cont6 {
+    text-align: center;
+    padding: 30px;
+    color: white;
+}
+
+.container {
+
+    width: 68%;
+    height: 70vh;
+    position: relative;
+    left: 16%;
+    top: 5vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 100px 100px;
+    gap: 10px 10px;
+
+}
+
+.box1 img {
+    width: 75%;
+    height: 27vh;
+    border-radius: 12%;
+}
+
+.box2 img {
+    width: 75%;
+    height: 27vh;
+    border-radius: 12%;
+
+}
+
+.box3 img {
+    width: 75%;
+    height: 27vh;
+    border-radius: 12%;
+
+}
+
+.box4 img {
+    width: 75%;
+    height: 27vh;
+    position: relative;
+    top: 20vh;
+    border-radius: 12%;
+
+}
+
+.box5 img {
+    width: 75%;
+    height: 27vh;
+    position: relative;
+    top: 20vh;
+    border-radius: 12%;
+
+}
+
+.box6 img {
+    width: 75%;
+    height: 27vh;
+    position: relative;
+    top: 20vh;
+    border-radius: 12%;
+
+}
+
+/* the end of the section */
+.sec7 {
+
+    width: 100%;
+    height: 100vh;
+    background-color: antiquewhite;
+}
+
+.right {
+
+    position: relative;
+    left: 70%;
+    bottom: 40vh;
+    width: fit-content;
+
+}
+
+.right input {
+    padding: 20px;
+    width: 150%;
+    background-color: rgb(208, 199, 199);
+
+}
+
+.left {
+
+    width: 50%;
+    left: 10%;
+    top: 12vh;
+    font-size: larger;
+    position: relative;
+}
+
+button {
+    position: relative;
+    top: 30vh;
+    background-color: goldenrod;
+}
